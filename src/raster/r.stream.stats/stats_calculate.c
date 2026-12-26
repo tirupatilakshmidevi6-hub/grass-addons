@@ -195,7 +195,7 @@ int stats(int order_max)
 
         stats_total.bifur_ratio += ord_stats[i - 1].bifur_ratio;
         stats_total.length_ratio += ord_stats[i - 1].length_ratio;
-        stats_total.area_ratio += ord_stats[i - 1].area_ratio;
+        stats_total.area_ratio += ord_stats[i].area_ratio;
         stats_total.slope_ratio += ord_stats[i - 1].slope_ratio;
         stats_total.gradient_ratio += ord_stats[i - 1].gradient_ratio;
 
@@ -204,7 +204,7 @@ int stats(int order_max)
         stats_total.std_length_ratio +=
             (ord_stats[i - 1].length_ratio * ord_stats[i - 1].length_ratio);
         stats_total.std_area_ratio +=
-            (ord_stats[i - 1].area_ratio * ord_stats[i - 1].area_ratio);
+            (ord_stats[i].area_ratio * ord_stats[i].area_ratio);
         stats_total.std_slope_ratio +=
             (ord_stats[i - 1].slope_ratio * ord_stats[i - 1].slope_ratio);
         stats_total.std_gradient_ratio +=
